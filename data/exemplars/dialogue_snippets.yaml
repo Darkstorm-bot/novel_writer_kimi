@@ -1,0 +1,79 @@
+exemplars:
+  - id: cid_s1e4_tarika_poison
+    character: dr_tarika
+    context: "discovering poison type"
+    tone: "analytical_suspense"
+    source: "CID Season 1, Episode 4"
+    text: |
+      "Yeh zehar cyanide hai, Abhijeet.
+      Aur cyanide sirf ek doctor ya chemist hi laa sakta hai."
+    tags: ["medical_jargon", "accusatory", "deduction"]
+
+  - id: cid_s2e1_abhijeet_lead
+    character: abhijeet
+    context: "following a lead"
+    tone: "determined"
+    source: "CID Season 2, Episode 1"
+    text: |
+      "Daya, tum darwaze ki nigehbaani karo.
+      Main andar jaata hoon."
+    tags: ["command_structure", "team_coordination"]
+
+  - id: noir_detective_monologue
+    character: detective
+    context: "introducing case"
+    tone: "cynical_noir"
+    source: "Classic Noir Style"
+    text: |
+      "The rain fell like the city was washing its sins away.
+      But some stains don't come out, no matter how hard the sky tries."
+    tags: ["atmosphere", "metaphor", "pov_interior"]
+
+  - id: romance_revelation
+    character: protagonist
+    context: "emotional confession"
+    tone: "vulnerable"
+    source: "Literary Fiction Template"
+    text: |
+      "I waited ten years to say this, and now the words feel too small
+      for everything they've been carrying."
+    tags: ["emotional_beats", "subtext", "restraint"]
+
+  - id: scifi_exposition
+    character: scientist
+    context: "explaining discovery"
+    tone: "analytical_awe"
+    source: "Science Fiction Template"
+    text: |
+      "The equations were beautiful. Dangerous things often are.
+      That's how you know they matter."
+    tags: ["technical_poetry", "character_voice", "show_dont_tell"]
+
+tone_markers:
+  analytical_suspense:
+    markers: ["precise vocabulary", "questioning tone", "deductive leaps"]
+    avoid: ["emotional outbursts", "vague language"]
+    
+  determined:
+    markers: ["short sentences", "action verbs", "forward momentum"]
+    avoid: ["introspection", "passive constructions"]
+    
+  cynical_noir:
+    markers: ["metaphor", "weather imagery", "moral ambiguity"]
+    avoid: ["optimism", "direct emotion"]
+
+voice_profiles:
+  dr_tarika:
+    fingerprint: "analytical, uses medical jargon, questions aggressively"
+    vocabulary: ["toxicology", "autopsy", "evidence", "probability"]
+    sentence_length: "medium"
+    
+  abhijeet:
+    fingerprint: "commanding, loyal, action-oriented, protective of team"
+    vocabulary: ["lead", "perimeter", "backup", "suspect"]
+    sentence_length: "short"
+    
+  detective:
+    fingerprint: "cynical, observant, morally gray, poetic interior monologue"
+    vocabulary: ["sin", "rain", "shadow", "truth"]
+    sentence_length: "varied"

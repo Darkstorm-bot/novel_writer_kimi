@@ -1,0 +1,49 @@
+system:
+  name: "Narrative Nexus V4.0"
+  version: "4.0.0"
+  
+pipeline:
+  critic_threshold: 7.0
+  max_rewrite_attempts: 3
+  max_chapters: 50
+  
+  # State timeouts
+  phase_timeout:
+    concept: 300
+    outline: 300
+    beatsheet: 300
+    draft: 600
+    critique: 120
+    rewrite: 600
+    polish: 300
+    consistency: 180
+    export: 60
+
+memory:
+  vector_db_path: "data/projects/{project_id}/vector_db"
+  chunk_size: 200
+  chunk_overlap: 50
+  top_k: 5
+  
+  episodic_path: "data/projects/{project_id}/memory/episodes.json"
+  character_path: "data/projects/{project_id}/memory/characters.json"
+  lore_path: "data/projects/{project_id}/memory/lore.yaml"
+
+export:
+  formats: ["md", "epub", "pdf"]
+  output_path: "data/projects/{project_id}/export"
+  
+  epub:
+    css_template: "templates/epub.css"
+    cover_image: null
+    
+  pdf:
+    page_size: "A5"
+    font_family: "Georgia"
+    font_size: 11
+    line_height: 1.6
+
+logging:
+  level: "INFO"
+  format: "json"
+  file: "logs/nexus.log"
